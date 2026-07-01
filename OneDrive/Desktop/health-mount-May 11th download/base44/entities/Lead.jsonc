@@ -1,0 +1,36 @@
+{
+  "name": "Lead",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Full Name"
+    },
+    "email": {
+      "type": "string",
+      "title": "Email"
+    },
+    "hospital_name": {
+      "type": "string",
+      "title": "Hospital Name"
+    },
+    "number_of_beds": {
+      "type": "number",
+      "title": "Number of Beds"
+    },
+    "source": {
+      "type": "string",
+      "title": "Source",
+      "enum": [
+        "roi_model",
+        "strategy_call",
+        "sticky_cta"
+      ]
+    }
+  },
+  "required": [
+    "name",
+    "email",
+    "hospital_name"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Conversation",
+  "type": "object",
+  "properties": {
+    "visitor_name": {
+      "type": "string",
+      "title": "Visitor Name"
+    },
+    "visitor_email": {
+      "type": "string",
+      "title": "Visitor Email"
+    },
+    "page_url": {
+      "type": "string",
+      "title": "Page URL"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "open",
+        "pending",
+        "resolved"
+      ],
+      "default": "open"
+    },
+    "unread_count": {
+      "type": "number",
+      "title": "Unread Count",
+      "default": 0
+    },
+    "last_message": {
+      "type": "string",
+      "title": "Last Message"
+    },
+    "last_message_at": {
+      "type": "string",
+      "title": "Last Message At"
+    }
+  },
+  "required": [
+    "visitor_name",
+    "visitor_email"
+  ]
+}

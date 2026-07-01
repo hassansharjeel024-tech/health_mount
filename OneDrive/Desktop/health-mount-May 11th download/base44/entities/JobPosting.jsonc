@@ -1,0 +1,83 @@
+{
+  "name": "JobPosting",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "title": "Job Title"
+    },
+    "specialty": {
+      "type": "string",
+      "title": "Specialty",
+      "enum": [
+        "Hospitalist",
+        "Emergency Medicine",
+        "Outpatient Medicine"
+      ]
+    },
+    "location": {
+      "type": "string",
+      "title": "Location"
+    },
+    "facilityName": {
+      "type": "string",
+      "title": "Facility Name"
+    },
+    "assignmentType": {
+      "type": "string",
+      "title": "Assignment Type",
+      "enum": [
+        "Locum Tenens",
+        "Permanent",
+        "Part-Time",
+        "PRN"
+      ]
+    },
+    "startDate": {
+      "type": "string",
+      "format": "date",
+      "title": "Start Date"
+    },
+    "duration": {
+      "type": "string",
+      "title": "Duration"
+    },
+    "schedule": {
+      "type": "string",
+      "title": "Schedule"
+    },
+    "compensation": {
+      "type": "string",
+      "title": "Compensation"
+    },
+    "description": {
+      "type": "string",
+      "title": "Description"
+    },
+    "requirements": {
+      "type": "string",
+      "title": "Requirements"
+    },
+    "contactEmail": {
+      "type": "string",
+      "title": "Contact Email"
+    },
+    "isActive": {
+      "type": "boolean",
+      "title": "Active",
+      "default": true
+    },
+    "postedDate": {
+      "type": "string",
+      "format": "date",
+      "title": "Posted Date"
+    }
+  },
+  "required": [
+    "title",
+    "specialty",
+    "location",
+    "facilityName",
+    "assignmentType"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "JobApplication",
+  "type": "object",
+  "properties": {
+    "jobPostingId": {
+      "type": "string",
+      "title": "Job Posting ID"
+    },
+    "jobTitle": {
+      "type": "string",
+      "title": "Job Title"
+    },
+    "name": {
+      "type": "string",
+      "title": "Full Name"
+    },
+    "email": {
+      "type": "string",
+      "title": "Email"
+    },
+    "specialtyInterest": {
+      "type": "string",
+      "title": "Specialty Interest"
+    },
+    "linkedinUrl": {
+      "type": "string",
+      "title": "LinkedIn URL"
+    },
+    "cvUrl": {
+      "type": "string",
+      "title": "CV / Resume URL"
+    },
+    "message": {
+      "type": "string",
+      "title": "Message"
+    }
+  },
+  "required": [
+    "jobPostingId",
+    "name",
+    "email"
+  ]
+}
